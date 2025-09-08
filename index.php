@@ -35,11 +35,11 @@
             display: none;
         }
         h1, h2 {
-            color: red;
+            color: orange;
         }
         button {
-            background-color: gray;
-            color: white;
+            background-color: blue;
+            color:white;
             border: none;
             padding: 10px 20px;
             text-align: center;
@@ -51,18 +51,18 @@
             border-radius: 5px;
         }
         button:hover {
-            background-color: gray;
+            background-color:blue;
         }
     </style>
 </head>
 <body>
-    <h1>Sistema de Gestión de Clientes</h1>
+    <h1>Tabla  de Clientes</h1>
     
     <form method="post" action="">
         <div class="cliente-section">
             <h2>Cliente 1</h2>
             <div class="form-group">
-                <label for="nombre1">Nombre:</label>
+                <label for="nombre1">Nombre del cliente:</label>
                 <input type="text" id="nombre1" name="nombre1" required>
             </div>
             <div class="form-group">
@@ -70,7 +70,7 @@
                 <input type="text" id="nit1" name="nit1" required>
             </div>
             <div class="form-group">
-                <label for="correo1">Correo:</label>
+                <label for="correo1">Correo electronico:</label>
                 <input type="email" id="correo1" name="correo1" required>
             </div>
         </div>
@@ -78,7 +78,7 @@
         <div class="cliente-section">
             <h2>Cliente 2</h2>
             <div class="form-group">
-                <label for="nombre2">Nombre:</label>
+                <label for="nombre2">Nombre del cliente:</label>
                 <input type="text" id="nombre2" name="nombre2" required>
             </div>
             <div class="form-group">
@@ -86,12 +86,12 @@
                 <input type="text" id="nit2" name="nit2" required>
             </div>
             <div class="form-group">
-                <label for="correo2">Correo:</label>
+                <label for="correo2">Correo electronico:</label>
                 <input type="email" id="correo2" name="correo2" required>
             </div>
         </div>
 
-        <button type="submit">Mostrar Información</button>
+        <button type="submit">Mostrar Datos</button>
     </form>
 
     <?php
